@@ -1,0 +1,1386 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البحث التقني | NEXUS MAGAZINE</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7faf9;
+            color: #243842;
+            line-height: 1.9;
+        }
+
+        header {
+            background: #06304d;
+            color: white;
+            padding: 22px 8%;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background: #006b61;
+            padding: 12px 8%;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d5f5e9;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .intro {
+            background: #eaf7f3;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border-right: 5px solid #249b78;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border: 1px solid #dce9e5;
+            border-radius: 12px;
+        }
+
+        .section h2 {
+            color: #006b61;
+            margin-bottom: 12px;
+            font-size: 22px;
+        }
+
+        .section h3 {
+            color: #06304d;
+            margin: 15px 0 5px;
+        }
+
+        ul {
+            padding-right: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #dce9e5;
+            padding: 12px;
+            text-align: right;
+        }
+
+        th {
+            background: #eaf7f3;
+            color: #06304d;
+        }
+
+        footer {
+            background: #06304d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 92%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .section {
+                padding: 17px;
+            }
+        }
+
+/* تحسين شكل صفحة البحث */
+
+body {
+    background: #f1f7f5;
+}
+
+.intro {
+    background: linear-gradient(135deg, #06304d, #006b61);
+    color: white;
+    padding: 45px 30px;
+    border: none;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(6, 48, 77, 0.15);
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #eaf7f3;
+    
+}
+
+.section {
+    box-shadow: 0 4px 15px rgba(6, 48, 77, 0.05);
+    transition: 0.3s;
+}
+
+.section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(6, 48, 77, 0.10);
+}
+
+.section h2 {
+    border-right: 4px solid #249b78;
+    padding-right: 12px;
+}
+
+.architecture {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.layer-card {
+    background: #eaf7f3;
+    border: 1px solid #cde7dd;
+    border-radius: 14px;
+    padding: 22px 12px;
+    text-align: center;
+}
+
+.layer-card .symbol {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.layer-card h3 {
+    color: #006b61;
+}
+
+.flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.flow-item {
+    background: #06304d;
+    color: white;
+    padding: 16px 20px;
+    border-radius: 12px;
+    text-align: center;
+    min-width: 130px;
+}
+
+.flow-arrow {
+    color: #249b78;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.highlight {
+    background: #eaf7f3;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+    border-right: 4px solid #249b78;
+}
+
+@media (max-width: 650px) {
+    .architecture {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h2 {
+        font-size: 23px;
+    }
+}
+
+.question-nav {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border: 1px solid #dce9e5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.question-nav h3 {
+    width: 100%;
+    color: #06304d;
+}
+
+.question-nav a {
+    text-decoration: none;
+    color: #006b61;
+    background: #eaf7f3;
+    padding: 10px 15px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.question-nav a:hover {
+    background: #006b61;
+    color: white;
+    transform: translateY(-3px);
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.section {
+    scroll-margin-top: 25px;
+}
+
+.question-nav {
+    position: relative;
+}
+
+.question-nav a {
+    border: 1px solid #cde7dd;
+    font-weight: bold;
+}
+
+/* HTTPS Security Section */
+
+.security-section {
+    background: linear-gradient(145deg, #06304d, #006b61);
+    padding: 35px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    color: white;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(6,48,77,0.15);
+}
+
+.security-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.security-label {
+    color: #7ce0b5;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.security-heading h2 {
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.security-heading p {
+    color: #d5eee8;
+}
+
+.security-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 25px 0;
+}
+
+.security-node {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 16px;
+    padding: 22px;
+    min-width: 150px;
+    text-align: center;
+}
+
+.security-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.security-node p {
+    color: #d5eee8;
+    font-size: 14px;
+}
+
+.secure-connection {
+    text-align: center;
+    min-width: 150px;
+}
+
+.lock-icon {
+    font-size: 35px;
+    animation: lockPulse 2s infinite;
+}
+
+.connection-line {
+    height: 3px;
+    background: #7ce0b5;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+.secure-connection span {
+    font-size: 10px;
+    color: #7ce0b5;
+    font-weight: bold;
+}
+
+.security-message {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.security-message > span {
+    background: #249b78;
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.security-message h3 {
+    color: #7ce0b5;
+}
+
+.security-message p {
+    color: #eaf7f3;
+    font-size: 14px;
+}
+
+@keyframes lockPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 600px) {
+    .security-section {
+        padding: 22px 15px;
+    }
+
+    .security-visual {
+        flex-direction: column;
+    }
+
+    .secure-connection {
+        width: 100%;
+    }
+}
+
+/* Scroll Animations */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* Reading Progress Bar */
+
+.reading-progress {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 5px;
+    background: #dce9e5;
+    z-index: 9999;
+}
+
+#reading-progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #249b78, #7ce0b5);
+    transition: width 0.1s linear;
+}
+
+/* Back To Top Button */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #006b61;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.3s;
+    z-index: 999;
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#backToTop:hover {
+    background: #06304d;
+    transform: translateY(-5px);
+}
+
+/* Interactive Side Index */
+
+.side-index {
+    position: fixed;
+    right: 15px;
+    top: 35%;
+    width: 210px;
+    background: white;
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid #dce9e5;
+    box-shadow: 0 5px 20px rgba(6,48,77,0.08);
+    z-index: 100;
+}
+
+.side-index h3 {
+    color: #06304d;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.side-link {
+    display: block;
+    text-decoration: none;
+    color: #52666b;
+    padding: 9px;
+    margin: 5px 0;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.side-link:hover,
+.side-link.active {
+    background: #eaf7f3;
+    color: #006b61;
+    font-weight: bold;
+    border-right: 3px solid #249b78;
+}
+
+@media (max-width: 1200px) {
+    .side-index {
+        display: none;
+    }
+}
+
+/* Dark Mode Button */
+
+.theme-toggle {
+    background: #06304d;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 9px 16px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    background: #249b78;
+}
+
+/* Dark Theme */
+
+body.dark-mode {
+    background: #101b24;
+    color: #e5eeee;
+}
+
+body.dark-mode .section,
+body.dark-mode .question-nav,
+body.dark-mode .side-index {
+    background: #1c2b36;
+    border-color: #344955;
+}
+
+body.dark-mode .section h2,
+body.dark-mode .side-index h3,
+body.dark-mode .question-nav h3 {
+    color: #7ce0b5;
+}
+
+body.dark-mode .section h3 {
+    color: #a9d9ca;
+}
+
+body.dark-mode .section p,
+body.dark-mode .section li {
+    color: #e5eeee;
+}
+
+body.dark-mode .question-nav a {
+    background: #263d49;
+    color: #7ce0b5;
+}
+
+body.dark-mode .side-link {
+    color: #d5e5e5;
+}
+
+body.dark-mode .side-link.active {
+    background: #285344;
+    color: #7ce0b5;
+}
+
+body.dark-mode th {
+    background: #263d49;
+    color: #7ce0b5;
+}
+
+body.dark-mode td {
+    background: #1c2b36;
+    color: #e5eeee;
+    border-color: #344955;
+}
+
+body.dark-mode .highlight {
+    background: #263d49;
+    color: #e5eeee;
+}
+
+body.dark-mode .layer-card {
+    background: #263d49;
+    border-color: #344955;
+}
+
+body.dark-mode .layer-card h3 {
+    color: #7ce0b5;
+}
+
+body.dark-mode .theme-toggle {
+    background: #249b78;
+}
+
+/* Font Size Controls */
+
+.font-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    background: white;
+    padding: 14px 18px;
+    border: 1px solid #dce9e5;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.font-controls span {
+    font-weight: bold;
+    color: #06304d;
+}
+
+.font-controls button {
+    background: #eaf7f3;
+    color: #006b61;
+    border: 1px solid #cde7dd;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.font-controls button:hover {
+    background: #006b61;
+    color: white;
+}
+
+body.dark-mode .font-controls {
+    background: #1c2b36;
+    border-color: #344955;
+}
+
+body.dark-mode .font-controls span {
+    color: #7ce0b5;
+}
+
+body.dark-mode .font-controls button {
+    background: #263d49;
+    color: #7ce0b5;
+}
+
+/* References Section */
+
+.references-section {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #dce9e5;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(6,48,77,0.06);
+}
+
+.references-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.references-label {
+    color: #249b78;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.references-heading h2 {
+    color: #06304d;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.references-heading p {
+    color: #64777c;
+}
+
+.references-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.reference-card {
+    position: relative;
+    background: #f7faf9;
+    border: 1px solid #dce9e5;
+    border-radius: 14px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.reference-card:hover {
+    transform: translateY(-5px);
+    border-color: #249b78;
+    box-shadow: 0 8px 20px rgba(6,48,77,0.08);
+}
+
+.reference-number {
+    position: absolute;
+    top: 15px;
+    left: 18px;
+    color: #b4c9c1;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.reference-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.reference-card h3 {
+    color: #06304d;
+    margin-bottom: 8px;
+}
+
+.reference-card p {
+    color: #64777c;
+    font-size: 14px;
+    min-height: 50px;
+}
+
+.reference-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #006b61;
+    color: white;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.reference-card a:hover {
+    background: #06304d;
+}
+
+.references-note {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #eaf7f3;
+    color: #006b61;
+    padding: 16px;
+    border-radius: 10px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.references-note span {
+    font-size: 22px;
+}
+
+/* Dark Mode References */
+
+body.dark-mode .references-section {
+    background: #1c2b36;
+    border-color: #344955;
+}
+
+body.dark-mode .references-heading h2 {
+    color: #7ce0b5;
+}
+
+body.dark-mode .references-heading p {
+    color: #c5d5d5;
+}
+
+body.dark-mode .reference-card {
+    background: #263d49;
+    border-color: #344955;
+}
+
+body.dark-mode .reference-card h3 {
+    color: #7ce0b5;
+}
+
+body.dark-mode .reference-card p {
+    color: #d5e5e5;
+}
+
+body.dark-mode .references-note {
+    background: #285344;
+    color: #7ce0b5;
+}
+
+/* Mobile References */
+
+@media (max-width: 650px) {
+    .references-section {
+        padding: 20px 15px;
+    }
+
+    .references-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .references-heading h2 {
+        font-size: 22px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+<div class="reading-progress">
+    <div id="reading-progress-bar"></div>
+</div>
+
+    <header>
+        <h1>NEXUS MAGAZINE</h1>
+        <p>مجلة المعرفة والتكنولوجيا</p>
+    </header>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html">التكنولوجيا</a>
+        <a href="index.html">العلوم</a>
+        <a href="index.html">الثقافة</a>
+        <a href="about.html">من نحن</a>
+        <a href="research.html">البحث التقني</a>
+
+<button id="themeToggle" class="theme-toggle">
+    🌙 الوضع الليلي
+</button>
+
+    </nav>
+
+<aside class="side-index">
+    <h3>محتويات البحث</h3>
+
+    <a href="#q1" class="side-link active">01 - طبقات الويب</a>
+    <a href="#q2" class="side-link">02 - الطلب والاستجابة</a>
+    <a href="#q3" class="side-link">03 - HTTPS و API</a>
+    <a href="#q4" class="side-link">04 - HTTP و HTTPS</a>
+    <a href="#q5" class="side-link">05 - تقييم الحماية</a>
+
+    <a href="#references" class="side-link">
+    06 - المراجع والمصادر
+</a>
+</aside>
+
+    <main class="container">
+
+<div class="font-controls">
+    <span>حجم الخط:</span>
+    <button id="decreaseFont">A−</button>
+    <button id="resetFont">A</button>
+    <button id="increaseFont">A+</button>
+</div>
+
+        <div class="intro">
+            <h2>الهيكلية ثلاثية الطبقات وآليات الاتصال في تطبيقات الويب</h2>
+            <p>
+                يتناول هذا البحث كيفية عمل تطبيقات الويب، ودور الطبقات المختلفة
+                في تنظيم البيانات، بالإضافة إلى أهمية تشفير الاتصال وحماية
+                المعلومات الحساسة.
+            </p>
+        </div>
+
+<div class="question-nav">
+    <h3>محتويات البحث</h3>
+    <a href="#q1">01 - طبقات تطبيق الويب</a>
+    <a href="#q2">02 - الطلب والاستجابة</a>
+    <a href="#q3">03 - HTTPS و API</a>
+    <a href="#q4">04 - HTTP vs HTTPS</a>
+    <a href="#q5">05 - تقييم الحماية</a>
+</div>
+
+<section class="section" id="q1">
+    <h2>1. ما هي الطبقات الثلاث لتطبيق الويب؟</h2>
+
+            <h3>الواجهة الأمامية (Frontend)</h3>
+            <p>
+                هي الجزء الذي يراه المستخدم ويتفاعل معه، وتشمل النصوص والصور
+                والأزرار والقوائم. وتُستخدم لغات HTML وCSS وJavaScript في بنائها.
+            </p>
+
+            <h3>الواجهة الخلفية (Backend)</h3>
+            <p>
+                هي الجزء المسؤول عن معالجة الطلبات وتنفيذ العمليات والتحقق
+                من البيانات وتنظيم الاتصال بين الواجهة الأمامية وقاعدة البيانات.
+            </p>
+
+            <h3>قاعدة البيانات (Database)</h3>
+            <p>
+                هي المكان الذي تُخزن فيه البيانات بشكل منظم، مثل حسابات
+                المستخدمين والمقالات والمعلومات المختلفة.
+            </p>
+        </section>
+
+<section class="section" id="q2">
+            <h2>2. كيف تتم دورة الطلب والاستجابة؟</h2>
+
+            <p>
+                عندما يتفاعل المستخدم مع موقع الويب، يرسل المتصفح طلبًا إلى
+                الخادم، ثم يعالج الخادم هذا الطلب ويرسل استجابة تحتوي على
+                البيانات أو النتيجة المطلوبة.
+            </p>
+
+            <h3>أنواع الطلبات</h3>
+            <ul>
+                <li>
+                    <strong>GET:</strong>
+                    يُستخدم لطلب البيانات من الخادم، وقد تظهر البيانات المطلوبة
+                    في عنوان الصفحة (URL).
+                </li>
+                <li>
+                    <strong>POST:</strong>
+                    يُستخدم لإرسال بيانات إلى الخادم، وتكون البيانات عادةً
+                    داخل جسم الطلب (Request Body).
+                </li>
+            </ul>
+
+            <p>
+                من المهم معرفة أن POST لا يعني أن البيانات مشفرة تلقائيًا؛
+                لذلك نحتاج إلى HTTPS لحمايتها أثناء انتقالها عبر الشبكة.
+            </p>
+
+<h3>مخطط دورة الاتصال</h3>
+
+<div class="flow">
+
+    <div class="flow-item">
+        💻<br>
+        المستخدم
+    </div>
+
+    <span class="flow-arrow">←→</span>
+
+    <div class="flow-item">
+        🌐<br>
+        المتصفح
+    </div>
+
+    <span class="flow-arrow">←→</span>
+
+    <div class="flow-item">
+        ⚙️<br>
+        الخادم
+    </div>
+
+    <span class="flow-arrow">←→</span>
+
+    <div class="flow-item">
+        🗄️<br>
+        قاعدة البيانات
+    </div>
+
+</div>
+
+        </section>
+<section class="section" id="q3">
+            <h2>3. كيف يساهم HTTPS وواجهات API في حماية البيانات؟</h2>
+
+            <h3>بروتوكول HTTPS</h3>
+            <p>
+                يستخدم HTTPS التشفير من خلال بروتوكول TLS لحماية البيانات
+                أثناء انتقالها بين المتصفح والخادم، مما يصعّب على الآخرين
+                قراءة البيانات المرسلة أو تعديلها أثناء انتقالها.
+            </p>
+
+            <h3>واجهات API</h3>
+            <p>
+                تسمح واجهات API بتبادل البيانات بين أجزاء التطبيق بطريقة
+                منظمة، ويمكن حمايتها باستخدام التحقق من هوية المستخدم
+                وتحديد الصلاحيات.
+            </p>
+
+            <h3>فصل قاعدة البيانات</h3>
+            <p>
+                يساعد فصل قاعدة البيانات في طبقة مستقلة على منع المستخدمين
+                من الوصول إليها مباشرة، حيث تتم عمليات الوصول من خلال
+                الواجهة الخلفية وفقًا للصلاحيات المحددة.
+            </p>
+        </section>
+
+<!-- HTTPS Security Visual -->
+<section class="security-section">
+
+    <div class="security-heading">
+        <span class="security-label">CYBER SECURITY</span>
+        <h2>كيف يحمي HTTPS بياناتك؟</h2>
+        <p>رحلة البيانات من المتصفح إلى الخادم عبر اتصال مشفر وآمن.</p>
+    </div>
+
+    <div class="security-visual">
+
+        <div class="security-node">
+            <div class="security-icon">💻</div>
+            <h3>المتصفح</h3>
+            <p>يرسل البيانات</p>
+        </div>
+
+        <div class="secure-connection">
+            <div class="lock-icon">🔒</div>
+            <div class="connection-line"></div>
+            <span>ENCRYPTED CONNECTION</span>
+        </div>
+
+        <div class="security-node">
+            <div class="security-icon">🖥️</div>
+            <h3>الخادم</h3>
+            <p>يستقبل البيانات</p>
+        </div>
+
+    </div>
+
+    <div class="security-message">
+        <span>✓</span>
+        <div>
+            <h3>اتصال محمي باستخدام TLS</h3>
+            <p>
+                يساعد HTTPS على تشفير البيانات أثناء انتقالها،
+                والتحقق من هوية الموقع، والحفاظ على سلامة المعلومات.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<section class="section" id="q4">
+            <h2>4. ما الفرق بين HTTP وHTTPS؟</h2>
+
+            <table>
+                <tr>
+                    <th>وجه المقارنة</th>
+                    <th>HTTP</th>
+                    <th>HTTPS</th>
+                </tr>
+                <tr>
+                    <td>تشفير البيانات</td>
+                    <td>لا يوفر تشفير TLS</td>
+                    <td>يوفر تشفير TLS</td>
+                </tr>
+                <tr>
+                    <td>حماية البيانات أثناء النقل</td>
+                    <td>أقل حماية</td>
+                    <td>حماية أفضل</td>
+                </tr>
+                <tr>
+                    <td>الاستخدام</td>
+                    <td>غير مناسب للبيانات الحساسة</td>
+                    <td>مناسب للمواقع التي تتعامل مع بيانات المستخدمين</td>
+                </tr>
+            </table>
+
+            <p>
+                لذلك يُعد HTTPS اختيارًا أفضل من HTTP عند إرسال البيانات
+                عبر الإنترنت، لأنه يساعد على حماية المعلومات من الاطلاع
+                عليها أو التلاعب بها أثناء انتقالها.
+            </p>
+        </section>
+
+       <section class="section" id="q5">
+            <h2>5. هل يكفي التشفير وفصل قاعدة البيانات لحماية المعلومات؟</h2>
+
+            <p>
+                لا، فالتشفير وفصل قاعدة البيانات من وسائل الحماية المهمة，
+                لكنهما لا يكفيان وحدهما لتأمين التطبيق بالكامل.
+            </p>
+
+            <h3>بعض المخاطر التي قد تواجه التطبيقات:</h3>
+            <ul>
+                <li>استخدام كلمات مرور ضعيفة أو سهلة التخمين.</li>
+                <li>وجود ثغرات أمنية في التطبيق.</li>
+                <li>عدم التحقق من صلاحيات المستخدمين بشكل صحيح.</li>
+                <li>هجمات حقن SQL التي تستهدف قواعد البيانات.</li>
+            </ul>
+
+            <h3>طرق تحسين الحماية:</h3>
+            <ul>
+                <li>استخدام كلمات مرور قوية وتخزينها بطريقة آمنة.</li>
+                <li>التحقق من هوية المستخدم وتحديد صلاحياته.</li>
+                <li>تحديث التطبيق ومعالجة الثغرات الأمنية.</li>
+                <li>استخدام استعلامات آمنة عند التعامل مع قواعد البيانات.</li>
+            </ul>
+
+            <p>
+                نستنتج أن حماية البيانات تحتاج إلى مجموعة من الإجراءات
+                الأمنية المتكاملة، وليس إلى وسيلة واحدة فقط.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>تطبيق البحث على مشروع NEXUS MAGAZINE</h2>
+
+            <p>
+                يعتمد مشروع NEXUS MAGAZINE على واجهة أمامية تم إنشاؤها
+                باستخدام HTML وCSS وJavaScript.
+            </p>
+
+            <ul>
+                <li>HTML مسؤول عن بناء هيكل صفحات الموقع.</li>
+                <li>CSS مسؤول عن تنسيق الصفحات والألوان والتصميم.</li>
+                <li>JavaScript مسؤول عن التفاعلات مثل البحث وإدارة المقالات.</li>
+                <li>
+                    يستخدم المشروع localStorage لحفظ المقالات محليًا
+                    داخل متصفح المستخدم.
+                </li>
+            </ul>
+
+            <p>
+                المشروع الحالي لا يحتوي على خادم خلفي أو قاعدة بيانات
+                مستقلة، ولذلك فهو يطبق بعض مفاهيم الواجهة الأمامية،
+                بينما يشرح البحث نظريًا دور بقية الطبقات ووسائل حمايتها.
+            </p>
+        </section>
+
+    </main>
+
+<!-- References Section -->
+
+<section class="references-section" id="references">
+
+    <div class="references-heading">
+        <span class="references-label">RESEARCH SOURCES</span>
+        <h2>المراجع والمصادر العلمية</h2>
+        <p>
+            مجموعة من المصادر التقنية الموثوقة التي اعتمد عليها
+            البحث في توضيح مفاهيم تطبيقات الويب وأمن المعلومات.
+        </p>
+    </div>
+
+    <div class="references-grid">
+
+        <div class="reference-card">
+            <span class="reference-number">01</span>
+            <div class="reference-icon">🌐</div>
+            <h3>MDN Web Docs</h3>
+            <p>دليل أمن مواقع الويب ومخاطر SQL Injection.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security"
+               target="_blank" rel="noopener noreferrer">
+                زيارة المصدر ↗
+            </a>
+        </div>
+
+        <div class="reference-card">
+            <span class="reference-number">02</span>
+            <div class="reference-icon">🔐</div>
+            <h3>OWASP – TLS</h3>
+            <p>شرح حماية الاتصالات وتشفير البيانات باستخدام TLS.</p>
+            <a href="https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html"
+               target="_blank" rel="noopener noreferrer">
+                زيارة المصدر ↗
+            </a>
+        </div>
+
+        <div class="reference-card">
+            <span class="reference-number">03</span>
+            <div class="reference-icon">⚙️</div>
+            <h3>OWASP – Web Services</h3>
+            <p>إرشادات تأمين خدمات الويب وواجهات API.</p>
+            <a href="https://cheatsheetseries.owasp.org/cheatsheets/Web_Service_Security_Cheat_Sheet.html"
+               target="_blank" rel="noopener noreferrer">
+                زيارة المصدر ↗
+            </a>
+        </div>
+
+        <div class="reference-card">
+            <span class="reference-number">04</span>
+            <div class="reference-icon">🛡️</div>
+            <h3>MDN – Web Security</h3>
+            <p>الممارسات الأساسية لحماية المواقع والمستخدمين.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/Security"
+               target="_blank" rel="noopener noreferrer">
+                زيارة المصدر ↗
+            </a>
+        </div>
+
+    </div>
+
+    <div class="references-note">
+        <span>✓</span>
+        تم اختيار هذه المراجع لدعم المعلومات التقنية الواردة في البحث.
+    </div>
+
+</section>
+
+    <footer>
+        <p>© 2026 NEXUS MAGAZINE - جميع الحقوق محفوظة</p>
+    </footer>
+<button id="backToTop" title="العودة إلى الأعلى">
+    ↑
+</button>
+<script>
+    const revealElements = document.querySelectorAll(
+        '.section, .security-section, .question-nav'
+    );
+
+    revealElements.forEach(element => {
+        element.classList.add('reveal');
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
+    });
+
+    revealElements.forEach(element => {
+        observer.observe(element);
+    });
+
+const progressBar = document.getElementById(
+    "reading-progress-bar"
+);
+
+window.addEventListener("scroll", () => {
+    const scrollTop = window.scrollY;
+
+    const scrollHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+    const progress = scrollHeight > 0
+        ? (scrollTop / scrollHeight) * 100
+        : 0;
+
+    progressBar.style.width = progress + "%";
+});
+
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 400) {
+        backToTop.classList.add("show");
+    } else {
+        backToTop.classList.remove("show");
+    }
+});
+
+backToTop.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+const sideLinks = document.querySelectorAll(".side-link");
+
+const questionSections = document.querySelectorAll(
+    "#q1, #q2, #q3, #q4, #q5"
+);
+
+const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            sideLinks.forEach(link => {
+                link.classList.remove("active");
+            });
+
+            const activeLink = document.querySelector(
+                `.side-link[href="#${entry.target.id}"]`
+            );
+
+            if (activeLink) {
+                activeLink.classList.add("active");
+            }
+        }
+    });
+}, {
+    threshold: 0.3
+});
+
+questionSections.forEach(section => {
+    sectionObserver.observe(section);
+});
+
+const themeToggle = document.getElementById("themeToggle");
+
+// تحميل الوضع المحفوظ
+if (localStorage.getItem("nexus-theme") === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+// تحديث نص الزر
+function updateThemeButton() {
+    if (document.body.classList.contains("dark-mode")) {
+        themeToggle.textContent = "☀️ الوضع النهاري";
+    } else {
+        themeToggle.textContent = "🌙 الوضع الليلي";
+    }
+}
+
+updateThemeButton();
+
+// تغيير الوضع عند الضغط
+themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    const isDark = document.body.classList.contains("dark-mode");
+
+    localStorage.setItem(
+        "nexus-theme",
+        isDark ? "dark" : "light"
+    );
+
+    updateThemeButton();
+});
+
+let fontSize = 16;
+
+const decreaseFont = document.getElementById("decreaseFont");
+const resetFont = document.getElementById("resetFont");
+const increaseFont = document.getElementById("increaseFont");
+
+const researchText = document.querySelectorAll(
+    ".section p, .section li, .section h3, .section td"
+);
+
+function updateFontSize() {
+    researchText.forEach(element => {
+        element.style.setProperty(
+            "font-size",
+            fontSize + "px",
+            "important"
+        );
+    });
+}
+increaseFont.addEventListener("click", () => {
+    if (fontSize < 24) {
+        fontSize += 2;
+        updateFontSize();
+    }
+});
+
+decreaseFont.addEventListener("click", () => {
+    if (fontSize > 12) {
+        fontSize -= 2;
+        updateFontSize();
+    }
+});
+
+resetFont.addEventListener("click", () => {
+    fontSize = 16;
+    updateFontSize();
+});
+
+</script>
+
+
+
+</body>
+</html>

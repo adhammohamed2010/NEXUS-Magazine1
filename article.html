@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقال - NEXUS Magazine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NEXUS <span>MAGAZINE</span></div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+        </nav>
+    </header>
+
+    <main class="article-page">
+        <a href="index.html" class="back-btn">← العودة للمقالات</a>
+
+        <span id="articleCategory"></span>
+        <h1 id="articleTitle"></h1>
+        <p id="articleDescription"></p>
+
+        <div class="article-content" id="articleContent"></div>
+        
+<section class="rating-section">
+    <h2>ما رأيك في هذا المقال؟</h2>
+    <p>قيّم المقال من نجمة إلى 5 نجوم</p>
+
+    <div class="rating-stars" id="ratingStars">
+        <button type="button" data-rating="1">★</button>
+        <button type="button" data-rating="2">★</button>
+        <button type="button" data-rating="3">★</button>
+        <button type="button" data-rating="4">★</button>
+        <button type="button" data-rating="5">★</button>
+    </div>
+
+    <p id="ratingMessage">لم يتم تقييم المقال بعد</p>
+
+    <div class="rating-summary">
+        <strong id="averageRating">0.0</strong>
+        <span>متوسط التقييم</span>
+        <span id="ratingCount">0 تقييم</span>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NEXUS Magazine - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="article.js"></script>
+
+</body>
+</html>

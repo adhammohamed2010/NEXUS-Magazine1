@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم | NEXUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NEXUS <span>ADMIN</span></div>
+
+        <nav>
+            <a href="index.html">المجلة</a>
+            <a href="about.html">من نحن</a>
+        </nav>
+    </header>
+
+    <main class="admin-page">
+
+        <h1>لوحة التحكم</h1>
+        <p>إدارة مقالات مجلة NEXUS</p>
+
+<section class="admin-stats">
+
+    <div class="stat-card">
+        <span>إجمالي المقالات</span>
+        <h2 id="totalArticles">0</h2>
+    </div>
+
+    <div class="stat-card">
+        <span>التكنولوجيا</span>
+        <h2 id="technologyCount">0</h2>
+    </div>
+
+    <div class="stat-card">
+        <span>العلوم</span>
+        <h2 id="scienceCount">0</h2>
+    </div>
+
+    <div class="stat-card">
+        <span>الثقافة</span>
+        <h2 id="cultureCount">0</h2>
+    </div>
+
+</section>
+
+        <section class="admin-form">
+
+            <h2>إضافة مقال جديد</h2>
+
+            <form id="articleForm">
+
+                <label for="title">عنوان المقال</label>
+                <input type="text" id="title" placeholder="اكتب عنوان المقال" required>
+
+                <label for="category">تصنيف المقال</label>
+                <select id="category" required>
+                    <option value="technology">التكنولوجيا</option>
+                    <option value="science">العلوم</option>
+                    <option value="culture">الثقافة</option>
+                </select>
+
+                <label for="description">وصف المقال</label>
+                <textarea id="description" placeholder="اكتب وصف المقال" required></textarea>
+<label for="content">محتوى المقال بالكامل</label>
+<textarea id="content" placeholder="اكتب تفاصيل المقال هنا..." rows="10" required></textarea>
+                <label for="image">رابط الصورة</label>
+                <input type="url" id="image" placeholder="https://example.com/image.jpg">
+
+                <button type="submit">إضافة المقال</button>
+
+            </form>
+
+        </section>
+
+        <section class="admin-list">
+            <h2>المقالات المضافة</h2>
+            <div id="adminArticles"></div>
+        </section>
+
+    </main>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS Magazine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NEXUS <span>MAGAZINE</span></div>
+
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#articles">التكنولوجيا</a>
+            <a href="#articles">العلوم</a>
+            <a href="#articles">الثقافة</a>
+            <a href="about.html">من نحن</a>
+            <a href="research.html">البحث التقني</a>
+        </nav>
+    </header>
+
+    <main>
+
+<div class="visitor-counter">
+    <span>👥 زوار المجلة</span>
+    <strong id="visitorCount">0</strong>
+</div>
+        <section class="hero">
+    <div class="hero-content">
+
+        <span class="hero-label">
+            NEXUS MAGAZINE
+        </span>
+
+        <h1>
+            اكتشف العالم
+            <span>من زاوية مختلفة</span>
+        </h1>
+
+        <p class="description">
+            وجهتك لاكتشاف أحدث الأخبار والمقالات
+            في عالم التكنولوجيا والعلوم والثقافة.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#articles" class="main-btn">
+                اكتشف المقالات
+                <span>←</span>
+            </a>
+
+            <a href="about.html" class="secondary-btn">
+                تعرف علينا
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-decoration">
+        <div class="hero-circle circle-one"></div>
+        <div class="hero-circle circle-two"></div>
+        <div class="hero-orbit">N</div>
+    </div>
+</section>
+
+<section class="featured-article">
+
+    <div class="featured-image">
+        <img
+            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1000"
+            alt="العالم والتكنولوجيا"
+        >
+        <span class="featured-badge">مقال مميز</span>
+    </div>
+
+    <div class="featured-content">
+
+        <span class="featured-category">التكنولوجيا</span>
+
+        <h2>
+            كيف يعيد التطور التكنولوجي تشكيل عالمنا؟
+        </h2>
+
+        <p>
+            من الذكاء الاصطناعي إلى الابتكارات الرقمية،
+            نعيش عصرًا تتغير فيه طريقة حياتنا وتواصلنا
+            واكتشافنا للعالم.
+        </p>
+
+        <a href="article.html?category=technology"
+           class="featured-btn">
+            اقرأ المقال
+            <span>←</span>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Most Read Articles -->
+<section class="most-read-section">
+    <div class="section-heading">
+        <span class="section-tag">POPULAR</span>
+        <h2>الأكثر قراءة</h2>
+        <p>اكتشف المقالات التي تحظى باهتمام القراء</p>
+    </div>
+
+    <div class="most-read-grid" id="mostReadArticles">
+        <!-- سيتم عرض المقالات هنا تلقائياً -->
+    </div>
+</section>
+
+        <section class="articles" id="articles">
+
+            <h2>أحدث المقالات</h2>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="ابحث عن مقال..."
+                >
+            </div>
+
+            <div class="categories">
+                <button class="category-btn active" data-category="all">الكل</button>
+                <button class="category-btn" data-category="technology">التكنولوجيا</button>
+                <button class="category-btn" data-category="science">العلوم</button>
+                <button class="category-btn" data-category="culture">الثقافة</button>
+            </div>
+
+            <div class="article-grid">
+
+                <article class="article-card" data-category="technology"
+    onclick="window.location.href='article.html?category=technology'">
+    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+     alt="الذكاء الاصطناعي">
+                    <span>التكنولوجيا</span>
+                    <h3>كيف يغير الذكاء الاصطناعي مستقبلنا؟</h3>
+                    <p>اكتشف تأثير التقنيات الحديثة على حياتنا اليومية.</p>
+                </article>
+
+                <article class="article-card" data-category="science"
+    onclick="window.location.href='article.html?category=science'">
+    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
+     alt="العلوم">
+                    <span>العلوم</span>
+                    <h3>رحلة الاكتشافات العلمية</h3>
+                    <p>تعرف على أبرز الابتكارات والاكتشافات الجديدة.</p>
+                </article>
+
+                <article class="article-card" data-category="culture"
+    onclick="window.location.href='article.html?category=culture'">
+    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800"
+     alt="الثقافة والقراءة">
+                    <span>الثقافة</span>
+                    <h3>الثقافة في العصر الرقمي</h3>
+                    <p>كيف غير الإنترنت طريقة تبادل المعرفة؟</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NEXUS Magazine - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
